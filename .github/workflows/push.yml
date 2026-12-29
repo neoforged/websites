@@ -1,6 +1,5 @@
 name: On Push
-on:
-  workflow_dispatch:
+on: push
 
 jobs:
   bash-script:
